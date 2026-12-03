@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7eee4">
+    <meta name="description" content="Um álbum digital feito de lembranças, carinho e pequenos momentos." />
+    <title>Michele Raquel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="paper-grain" aria-hidden="true"></div>
+    <header class="topbar">
+        <a 
+            class="brand" 
+            href="#inicio" 
+            aria-label="Nossa História, início"
+        >
+            <span class="brand-mark">♥</span>
+            <span>5 meses</span>
+        </a>
+        <nav class="nav-links" aria-label="Navegação principal">
+            <a href="#historia">Nossa história</a>
+            <a href="#album">Álbum</a>
+            <a href="#carta">Uma cartinha</a>
+        </nav>
+        <button class="music-button" id="musicToggle" type="button" aria-pressed="false"><span
+                class="music-icon">♫</span><span id="musicLabel">Ligar música</span></button>
+    </header>
+
+    <main>
+        <section class="hero section-wrap" id="inicio">
+            <div class="hero-copy">
+                <span class="eyebrow">
+                    <span class="tiny-heart">♥</span> feito de pequenos infinitos
+                </span>
+                <h1>O melhor lugar<br>é <em>ao seu lado.</em></h1>
+                <p class="hero-text">Um cantinho só nosso, para guardar os dias comuns que viraram extraordinários.</p>
+                <a class="primary-link" href="#historia">Passear pelas lembranças <span>↘</span></a>
+                <div class="hero-note"><span class="scribble-heart">♡</span><span>colecionando momentos<br>e motivos para sorrir</span></div>
+            </div>
+            <div class="hero-art" aria-label="Colagem de fotografias">
+                <div class="tape tape-one"></div>
+                <div class="hero-photo hero-photo-main">
+                    <img
+                        src="./assets/shalomemichele.jpeg"
+                        alt="Casal abraçado em um momento especial"><span class="photo-caption">meu lugar favorito
+                        ✿</span></div>
+                <div class="hero-photo hero-photo-small"><img
+                        src="./assets/michele.jpeg"
+                        alt="Mãos de um casal juntas"></div>
+                <div class="sticker sticker-star">✳</div>
+                <div class="sticker sticker-love">you<br>+ me</div>
+                <div class="date-stamp">desde<br><strong>o nosso<br>primeiro oi</strong></div>
+            </div>
+            <div class="scroll-cue">role devagar <span>↓</span></div>
+        </section>
+
+        <section class="intro section-wrap" id="historia">
+            <div class="section-kicker">Dúvido voce lembrar quem deu em cima de quem primeiro.</div>
+            <div class="intro-grid">
+                <div>
+                    <h2>Oi mamãe<br>Como vai a nenem?<em>esse perguntando é o shalom do joaquim.</em></h2>
+                    <p class="section-description">E depois eu apareci como o shalom pai e esposo, espero que os poucos dias que ja tivemos se tornem anos, décadas... a porra toda.</p>
+                </div>
+                <div class="counter-card">
+                    <span class="counter-label">desde o nosso dia especial</span>
+                    <div class="counter-number" id="daysTogether">169</div>
+                    <span class="counter-caption">dias escolhendo você</span>
+                    <span class="counter-doodle">♡</span>
+                </div>
+            </div>
+            <div class="timeline">
+                <article class="memory-row">
+                    <div class="memory-date">Podemos imaginar, não?</div>
+                    <div class="memory-dot"></div>
+                    <div class="memory-content"><span class="memory-tag">Eu e você</span>
+                        <h3>Um dia especial no Parque Estadual do Cocó</h3>
+                        <p>Foi aonde levei a Mariella pra brincar de soltar bolhas e ela pintou na mão e viu o helicóptero policial.
+                        </p>
+                    </div>
+                    <div class="memory-image tilt-left"><img
+                            src="./assets/ia-shalomemichele.jpeg"
+                            alt="" onerror="this.style.display='none'"><span>O parque é bonito, mas não como você ♡</span></div>
+                </article>
+                <article class="memory-row">
+                    <div class="memory-date">Vamos tentar de novo</div>
+                    <div class="memory-dot"></div>
+                    <div class="memory-content"><span class="memory-tag">Eu e você</span>
+                        <h3>Aquele sushi covarde no ponta negra CE</h3>
+                        <p>Eu sempre vou lá com meu tio, o melhor sushi tinha que ser o manauara.</p>
+                    </div>
+                    <div class="memory-image tilt-left"><img
+                            src="./assets/ia-shalomemichele1.jpeg"
+                            alt="Paisagem dourada ao pôr do sol"><span>O Sushi é bom, mas voce é 😋 ✨</span></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="letter-section section-wrap" id="carta">
+            <div class="letter-decoration">♡</div>
+            <div class="section-kicker">capítulo três · uma coisa que quero te dizer</div>
+            <h2>Abre quando<br>sentir <em>saudade.</em></h2>
+            <p class="letter-intro">Tem uma mensagem guardada aqui, feita especialmente para você.</p>
+            <button class="envelope" id="openLetter" type="button" aria-expanded="false"
+                aria-controls="letterContent"><span class="envelope-heart">♥</span><span class="envelope-label">abrir
+                    cartinha</span><span class="envelope-hint">com carinho, para você</span></button>
+            <div class="letter-content" id="letterContent" ><!-- hidden -->
+                <div class="letter-paper"><span class="letter-date">para o meu amor,</span>
+                    <p>Vou dizer quantas vezes for necessário, você é uma boa mulher, esposa e mãe, não dê ouvidos a quem disser o contrário.</p>
+                    <p>É por essa mulher que eu estou apaixonado sedento rsrsrs, espero que nossos dias sejam maravilhos como é a sensação de reponder as suas mensagens, atender as suas ligações, brincar na call com sua filha que divide o mesmo sorriso gratuito que você.</p>
+                    <p>Isto é para você se lembrar que apesar dos dias dificeis que nos aguardam, não tenho dúvida que foi Deus que abriu as portas para que possamos estar juntos, contando que contemos um ao outro o que está nos machucando, podemos tratar as feridas um do outro, ou eu posso fazer raiva a você só quero que voce fique comigo rsrsrsrs.</p><span class="letter-signature">Jesus eu amo essa mulher ♥</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="closing section-wrap">
+            <div class="closing-sparkle">✳</div>
+            <p>e se a vida é feita de instantes...</p>
+            <h2>que sorte a minha<br>dividir os meus com <em>você.</em></h2>
+            <div class="closing-heart">♡</div>
+            <span class="closing-small">nossa história está só começando</span>
+        </section>
+    </main>
+
+    <footer class="footer"><span>feito com amor, em cada detalhe</span><span>♥</span><span>para guardar o que
+            importa</span></footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden><button
+            class="lightbox-close" id="closeLightbox" type="button" aria-label="Fechar foto">×</button><img
+            id="lightboxImage" src="" alt="">
+        <p id="lightboxCaption"></p>
+    </div>
+
+    <audio id="backgroundMusic" loop preload="none" src="assets/sua-musica.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
