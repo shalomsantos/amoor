@@ -1,5 +1,5 @@
 const CONFIG = {
-  relationshipStartDate: '2024-02-14',
+  relationshipStartDate: '2026-06-17',
   musicPath: 'assets/sua-musica.mp3'
 };
 
